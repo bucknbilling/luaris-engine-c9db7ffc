@@ -1,0 +1,23 @@
+[package]
+name = "luaris-cli"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "luaris"
+path = "src/main.rs"
+
+[dependencies]
+luaris-ast.workspace = true
+luaris-passes.workspace = true
+full_moon.workspace = true
+mimalloc = "0.1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+libc = "0.2"
+
+[build-dependencies]
+lua-src = "=551.0.2"
+luau0-src = "=0.22.0"

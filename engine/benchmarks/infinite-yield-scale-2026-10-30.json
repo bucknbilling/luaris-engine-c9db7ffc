@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "date": "2026-10-30",
+  "measuredSource": "3785723f95ccbfff37db3a6bf97cbe3bff133d12",
+  "scope": "Controlled compiler generation only; neither Infinite Yield nor Roblox gameplay executed",
+  "input": {
+    "bytes": 487818,
+    "lines": 13395,
+    "sha256": "383513ba89eae743afe379c377861aac413b13698b4e93b16cca88c896ae0220",
+    "upstreamGitBlob": "2749c82de1818ed2b6c4e014d09720f2eec9f88d",
+    "normalization": "Only final LF removed",
+    "productionContentIdentity": "Not established; failed input was not retained"
+  },
+  "settings": {
+    "preset": "scale",
+    "controls": "defaults",
+    "optionsHash": "5d3ffaefd2ee75de",
+    "target": "LuaU",
+    "loaderLayers": 3,
+    "nativeDeadlineMs": 300000,
+    "errorLineInformation": true,
+    "protectionLayersRemoved": false
+  },
+  "linux": {
+    "sourceArchiveSha256": "14b68d3c7e7febd5fea5ba811a2aeb2836ebfcd3aeacde8022b2f57eea4f7bb8",
+    "requestSha256": "43cc487da2ff0fb09d51f8c62c90c450dc901984df6b61ec6bacf7f408aa6049",
+    "seed": "334462",
+    "cliSha256": "2f63a0c914343f207c88c568160505151f75da8366b5302b6f8a842f66c838b5",
+    "isolation": {
+      "cpus": 1,
+      "memoryBytes": 3758096384,
+      "memoryAndSwapBytes": 3758096384,
+      "network": "none",
+      "readOnly": true,
+      "privileges": "non-root, all capabilities dropped, no-new-privileges"
+    },
+    "elapsedMs": 60960.60823299922,
+    "kernelPeakMemoryBytes": 3406884864,
+    "kernelPeakSwapBytes": 0,
+    "memoryLimitEvents": 0,
+    "oomEvents": 0,
+    "oomKills": 0,
+    "protocolOk": true,
+    "exitCode": 0,
+    "timedOut": false,
+    "stageMs": {
+      "core": 49197.07918,
+      "post": 10482.402311,
+      "pre": 871.704904
+    },
+    "outputBytes": 12626399,
+    "outputSha256": "3c7311e7d7c1c4eabe960e01863590fc2970aa3b8cb9739adb798b61bbba8545",
+    "outerLuauCompiled": true,
+    "productionUnchanged": true
+  },
+  "controlledPreviousCompiler": {
+    "source": "7a4d1211f7e42036f50d2d1c9445cfe66994ef24",
+    "cliSha256": "d35a06d18d4438556b121c77a5f8a3b316410cdbce7bf1ded464ea095b2853d9",
+    "sameRequestSha256": "43cc487da2ff0fb09d51f8c62c90c450dc901984df6b61ec6bacf7f408aa6049",
+    "sameBaseImageAndLimits": true,
+    "setup": "COPY-only old-binary override of the immutable successful test image; rootfs prefix and binary hash verified before/after",
+    "elapsedMsApproximate": 57690,
+    "kernelPeakMemoryBytes": 3758096384,
+    "kernelPeakSwapBytes": 0,
+    "oomEvents": 1,
+    "oomKills": 1,
+    "exitCode": 137,
+    "timedOut": false,
+    "outputBytes": 0,
+    "completed": false
+  },
+  "windowsPublicPipeline": {
+    "cliSha256": "dba0cd3485f17963af9100fe9d021b180a8a0e8ff3c61e654374f4855d72e5ea",
+    "seed": "73",
+    "elapsedMs": 69816.99190000001,
+    "outputBytes": 12543013,
+    "outputSha256": "40493c6f96937179976d09f5e892425c0a4fde98a2b2e9ecf2430ccf630a0351",
+    "usedFallback": false,
+    "outerLuauCompiled": true
+  },
+  "limits": [
+    "The previous compiler hit its memory limit; its failure censors full memory and completion latency, so no speedup percentage is claimed.",
+    "Different seeds/platforms are separate completion checks, not a controlled latency ratio.",
+    "The original failed job cannot be replayed byte-for-byte from retained data.",
+    "Compiler memory measurements do not establish a leak fix or protected-script execution overhead.",
+    "CI, deployment and live checks are separate release gates."
+  ]
+}

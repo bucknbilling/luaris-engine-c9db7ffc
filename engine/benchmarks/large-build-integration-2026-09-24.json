@@ -1,0 +1,184 @@
+{
+  "schema": 1,
+  "date": "2026-09-24",
+  "release": "0.4.676",
+  "scope": "Compiler copy-removal integrated with current main, allocator optimization retained, automatic large-script local-protection skip removed",
+  "sourceUrl": "https://raw.githubusercontent.com/EdgeIY/infiniteyield/master/source",
+  "parentMainCommit": "e66e116f688bce9e52abee5fe9c872d3992259e0",
+  "binary": {
+    "schema": 1,
+    "fingerprint": "8097e090e19aef3b66eedc764d075ffea426586852ea16c6e7cc1a2c9e852937",
+    "platform": "win32",
+    "arch": "x64",
+    "binarySha256": "e532d41bc9c8c49b870c73f9b4358c670a487e3bc56cce511b9baeea8266c52b"
+  },
+  "verification": "Full public Max and Scale defaults with the normal 300-second interactive deadline. Luau compiles the outer output; no Roblox gameplay was performed. Earlier and current preset timings are not an apples-to-apples comparison.",
+  "tests": {
+    "rust": { "passed": 470, "failed": 0, "ignored": 1 },
+    "serviceFullRun": { "passed": 730, "failed": 9, "files": 104 },
+    "serviceFixtureCorrections": "Eight tests assumed immediate Evergreen scheduling despite the new spread default; one expected the superseded Scale quota. Runtime settings remain unchanged. Added a scheduled rebuild regression.",
+    "serviceFocusedRerun": { "passed": 34, "failed": 0, "files": 3 },
+    "serviceUniquePassingTestsAcrossRuns": 740,
+    "serverBuild": "passed, including changelog validation and startup import/database smoke test",
+    "webTypecheck": "passed"
+  },
+  "presets": {
+    "max": {
+      "schema": 1,
+      "sourceSha256": "5200cf4b963879832bf5f2007e5ee708a445dfd6e913ae6f1093c8aedfc545c0",
+      "inputBytes": 487782,
+      "inputLines": 13395,
+      "optionsHash": "d314a930eb3ce978",
+      "binarySha256": "e532d41bc9c8c49b870c73f9b4358c670a487e3bc56cce511b9baeea8266c52b",
+      "timeoutMs": 300000,
+      "preset": "max",
+      "controls": "defaults",
+      "loaderLayers": 3,
+      "verification": "Full public pipeline; Luau compiles outer output without executing customer code",
+      "runs": [
+        {
+          "seed": "334462",
+          "totalMs": 71805.2968,
+          "stageMs": {
+            "macros": 908.9233,
+            "core": 48131.36719999999,
+            "antitamper": 22765.0063
+          },
+          "outputBytes": 13805075,
+          "outputSha256": "2723b0442fe37018047015f64c80d0644c9beb3358aa24ad91738e6176203762",
+          "usedFallback": false,
+          "matchesBaseline": null,
+          "steps": [
+            "OmitRegions",
+            "PeepholeOptimize",
+            "SplitStrings",
+            "MethodProxy",
+            "GlobalProxy",
+            "SharedStringPool",
+            "ControlFlowFlatten",
+            "MixedBooleanArithmetic",
+            "NumbersToExpressions",
+            "NumbersToExpressions",
+            "ConstantArray",
+            "Vmify",
+            "AddVararg",
+            "WrapInFunction",
+            "AntiTamper",
+            "AntiExecutor",
+            "ProxifyLocals",
+            "PeepholeOptimize"
+          ],
+          "luauCompiled": true,
+          "warnings": [
+            "Large script detected; Luaris kept all requested protection layers enabled and raised the size budget for this build.",
+            "Removed 26 comments before obfuscation.",
+            "Normalized line endings, trailing whitespace, and excessive blank lines.",
+            "Applied WYNF_JIT_MAX to 18 loop-heavy local functions."
+          ],
+          "matchesPreAllocatorOutputHash": true,
+          "preAllocatorTotalMs": 125266.8816
+        },
+        {
+          "seed": "73",
+          "totalMs": 72198.8382,
+          "stageMs": {
+            "macros": 966.0805,
+            "core": 48635.530699999996,
+            "antitamper": 22597.227
+          },
+          "outputBytes": 13493942,
+          "outputSha256": "4d86663da6939ac697249d20c9d35b7d42d3d505bb7bd97bff8808c0999acdf6",
+          "usedFallback": false,
+          "matchesBaseline": null,
+          "steps": [
+            "OmitRegions",
+            "PeepholeOptimize",
+            "SplitStrings",
+            "MethodProxy",
+            "GlobalProxy",
+            "SharedStringPool",
+            "ControlFlowFlatten",
+            "MixedBooleanArithmetic",
+            "NumbersToExpressions",
+            "NumbersToExpressions",
+            "ConstantArray",
+            "Vmify",
+            "AddVararg",
+            "WrapInFunction",
+            "AntiTamper",
+            "AntiExecutor",
+            "ProxifyLocals",
+            "PeepholeOptimize"
+          ],
+          "luauCompiled": true,
+          "warnings": [
+            "Large script detected; Luaris kept all requested protection layers enabled and raised the size budget for this build.",
+            "Removed 26 comments before obfuscation.",
+            "Normalized line endings, trailing whitespace, and excessive blank lines.",
+            "Applied WYNF_JIT_MAX to 18 loop-heavy local functions."
+          ],
+          "matchesPreAllocatorOutputHash": true,
+          "preAllocatorTotalMs": 119622.62280000001
+        }
+      ]
+    },
+    "scale": {
+      "schema": 1,
+      "sourceSha256": "5200cf4b963879832bf5f2007e5ee708a445dfd6e913ae6f1093c8aedfc545c0",
+      "inputBytes": 487782,
+      "inputLines": 13395,
+      "optionsHash": "6db6cedd37ed63b1",
+      "binarySha256": "e532d41bc9c8c49b870c73f9b4358c670a487e3bc56cce511b9baeea8266c52b",
+      "timeoutMs": 300000,
+      "preset": "scale",
+      "controls": "defaults",
+      "loaderLayers": 3,
+      "verification": "Full public pipeline; Luau compiles outer output without executing customer code",
+      "runs": [
+        {
+          "seed": "334462",
+          "totalMs": 85295.1991,
+          "stageMs": {
+            "macros": 1034.4805999999999,
+            "core": 56628.1543,
+            "antitamper": 27632.5642
+          },
+          "outputBytes": 14104917,
+          "outputSha256": "63dea96f907c4c3ca7e7e879fe7ade1db22d95fef37124258fe83f7757efba9a",
+          "usedFallback": false,
+          "matchesBaseline": null,
+          "steps": [
+            "OmitRegions",
+            "PeepholeOptimize",
+            "SplitStrings",
+            "MethodProxy",
+            "GlobalProxy",
+            "SharedStringPool",
+            "ControlFlowFlatten",
+            "MixedBooleanArithmetic",
+            "NumbersToExpressions",
+            "NumbersToExpressions",
+            "NumbersToExpressions",
+            "ConstantArray",
+            "Vmify",
+            "AddVararg",
+            "WrapInFunction",
+            "AntiTamper",
+            "AntiExecutor",
+            "ProxifyLocals",
+            "PeepholeOptimize"
+          ],
+          "luauCompiled": true,
+          "warnings": [
+            "Large script detected; Luaris kept all requested protection layers enabled and raised the size budget for this build.",
+            "Removed 26 comments before obfuscation.",
+            "Normalized line endings, trailing whitespace, and excessive blank lines.",
+            "Applied WYNF_JIT_MAX to 18 loop-heavy local functions."
+          ],
+          "matchesPreAllocatorOutputHash": true,
+          "preAllocatorTotalMs": 126996.8492
+        }
+      ]
+    }
+  }
+}

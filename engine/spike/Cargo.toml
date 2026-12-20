@@ -1,0 +1,14 @@
+[package]
+name = "luaris-spike"
+version = "0.0.0"
+edition = "2021"
+publish = false
+
+[[bin]]
+name = "roundtrip"
+path = "roundtrip.rs"
+
+[dependencies]
+# roblox feature = Luau grammar: string interpolation, type annotations,
+# compound assignment, continue, etc.
+full_moon = { version = "2", features = ["roblox"] }

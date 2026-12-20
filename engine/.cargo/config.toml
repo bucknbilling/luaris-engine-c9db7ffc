@@ -1,0 +1,5 @@
+[env]
+# full_moon's recursive CST walks need more than Windows' default test-thread
+# stack for generated VM/crypto programs. The production CLI uses 256 MiB.
+# Keep cargo test deterministic without requiring a shell-specific setup.
+RUST_MIN_STACK = { value = "67108864", force = false }

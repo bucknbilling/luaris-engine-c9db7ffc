@@ -1,0 +1,325 @@
+{
+  "schema": 1,
+  "generatedAtUtc": "2026-10-30T07:40:34.523972+00:00",
+  "scope": "Windows compilation evidence for the large mixed-VM build fix; Linux limits, release publication and gameplay are separate checks.",
+  "status": "windows_public_maximum_compilation_passed",
+  "gitBaseHead": "c53de9f8bd1cf215264bad669af261fad85c28ef",
+  "binary": {
+    "bytes": 16354304,
+    "sha256": "cc70f38fa9555fe55d68ed2a608931a31705041bf418d5cb78343884ae61c7e9"
+  },
+  "productionObservedFailure": {
+    "provenance": "Root read-only production artifact inspection reported in agent handoff",
+    "inputBytes": 487818,
+    "totalMs": 300907,
+    "ok": false,
+    "storedOutput": false,
+    "configuredDeadlineMs": 300000,
+    "error": "The engine ran past its 300s time limit.",
+    "sourceSha256": null,
+    "optionsHash": "84e3d72937d78b0b",
+    "settingsMatchReproduction": false
+  },
+  "compilerAstLayout": {
+    "beforeInlineBytes": {
+      "full_moon::ast::Expression": 880,
+      "full_moon::ast::Stmt": 4784,
+      "full_moon::ast::FunctionBody": 1944
+    },
+    "beforeProvenance": "Root/native-agent measured pre-boxing layout in handoff",
+    "afterInlineBytes": {
+      "full_moon::ast::Expression": 296,
+      "full_moon::ast::Stmt": 1760,
+      "full_moon::ast::NumericFor": 1440,
+      "full_moon::ast::If": 1504,
+      "full_moon::ast::GenericFor": 936,
+      "full_moon::ast::LocalFunction": 1648,
+      "full_moon::ast::FunctionDeclaration": 1672,
+      "full_moon::ast::FunctionBody": 1216,
+      "full_moon::ast::luau::TypeInfo": 736,
+      "full_moon::ast::luau::TypeSpecifier": 144,
+      "full_moon::ast::luau::TypeAssertion": 144,
+      "full_moon::ast::luau::IfExpression": 72,
+      "full_moon::ast::luau::TypeFunction": 1624,
+      "full_moon::ast::luau::ConstFunction": 1648,
+      "full_moon::ast::CompoundAssignment": 576
+    },
+    "afterMeasurementHelper": {
+      "bytes": 131072,
+      "sha256": "8af32d9ff20b27d443db4582b2ccb0c1036682fa8f920372a227db413589d567"
+    },
+    "storageChange": "Box private rare-syntax fields while retaining public getters/builders, AST enum variants and serialization shape."
+  },
+  "nativeControlledCompilations": [
+    {
+      "fixture": "existing controlled Infinite Yield fixture",
+      "sourceSha256": "e68f6e3d4cd71b6a24e21aa897d8518cbffa954c2d0af2556fdbe5eb7b978862",
+      "inputBytes": 494984,
+      "seed": "334462",
+      "configuredDeadlineMs": 300000,
+      "result": "success",
+      "outputSha256": "46abd171d3ca85bb8c3af672e6d9c7c4405eee26ceeb15d310dcf5644e9cbe62",
+      "metrics": {
+        "appliedCompatFlags": [],
+        "bloatBytes": 42923,
+        "coreBytes": 33984517,
+        "decoyFacadeBytes": 25105,
+        "hardcodedGlobalCount": 0,
+        "inputBytes": 494984,
+        "loaderCodec": "lz",
+        "loaderCompressedBytes": 7306225,
+        "loaderEncodedBytes": 8928821,
+        "loaderLayers": 3,
+        "loaderNumberPacked": true,
+        "loaderPacked": true,
+        "loaderRawBytes": 31800645,
+        "loaderTokenized": false,
+        "outputBytes": 8963062,
+        "payloadPackCount": 0,
+        "preBytes": 3480958,
+        "stageMs": {
+          "core": 110694.7013,
+          "post": 22544.0589,
+          "pre": 1143.45
+        }
+      },
+      "nativeAccountedStageTotalMs": 134382.2102,
+      "processWallMsReportedByPriorAgent": 134800,
+      "processWallTimingProvenance": "Root handoff rounded completion times; summaries store native stage timings, not process wall time.",
+      "outerLuauCompilationProvenance": "Prior native-agent handoff reports successful compile-only checks with engine/target/iy-check-outer.mjs; consolidation did not re-execute them.",
+      "customerCodeExecuted": false,
+      "memory": {
+        "platform": "Windows x64",
+        "measurement": "Sampled process private committed bytes and working set, not Lua runtime memory or total VM memory.",
+        "samplingIntervalSeconds": 2,
+        "sampleCount": 62,
+        "firstSampleElapsedMs": 29,
+        "lastSampleElapsedMs": 123223,
+        "peakSampledPrivateBytes": 11600760832,
+        "peakSampledWorkingSetBytes": 11249459200
+      }
+    },
+    {
+      "fixture": "public upstream Infinite Yield fixture",
+      "sourceSha256": "383513ba89eae743afe379c377861aac413b13698b4e93b16cca88c896ae0220",
+      "inputBytes": 487818,
+      "seed": "334462",
+      "configuredDeadlineMs": 300000,
+      "result": "success",
+      "outputSha256": "6a13407efc81530f2b161d22ce526503c32692c454fa61fd30600a71d5350c3e",
+      "metrics": {
+        "appliedCompatFlags": [],
+        "bloatBytes": 42923,
+        "coreBytes": 34305434,
+        "decoyFacadeBytes": 25105,
+        "hardcodedGlobalCount": 0,
+        "inputBytes": 487818,
+        "loaderCodec": "lz",
+        "loaderCompressedBytes": 7417961,
+        "loaderEncodedBytes": 9065376,
+        "loaderLayers": 3,
+        "loaderNumberPacked": true,
+        "loaderPacked": true,
+        "loaderRawBytes": 32091633,
+        "loaderTokenized": false,
+        "outputBytes": 9099609,
+        "payloadPackCount": 0,
+        "preBytes": 3508680,
+        "stageMs": {
+          "core": 110879.0024,
+          "post": 22786.006,
+          "pre": 1140.4315000000001
+        }
+      },
+      "nativeAccountedStageTotalMs": 134805.4399,
+      "processWallMsReportedByPriorAgent": 135260,
+      "processWallTimingProvenance": "Root handoff rounded completion times; summaries store native stage timings, not process wall time.",
+      "outerLuauCompilationProvenance": "Prior native-agent handoff reports successful compile-only checks with engine/target/iy-check-outer.mjs; consolidation did not re-execute them.",
+      "customerCodeExecuted": false,
+      "memory": {
+        "platform": "Windows x64",
+        "measurement": "Sampled process private committed bytes and working set, not Lua runtime memory or total VM memory.",
+        "samplingIntervalSeconds": 2,
+        "sampleCount": 62,
+        "firstSampleElapsedMs": 29,
+        "lastSampleElapsedMs": 123235,
+        "peakSampledPrivateBytes": 11691417600,
+        "peakSampledWorkingSetBytes": 11378647040
+      }
+    }
+  ],
+  "publicTypeScriptPipeline": {
+    "schema": 1,
+    "sourceSha256": "383513ba89eae743afe379c377861aac413b13698b4e93b16cca88c896ae0220",
+    "inputBytes": 487818,
+    "inputLines": 13395,
+    "optionsHash": "735318b3911b1c6b",
+    "binarySha256": "cc70f38fa9555fe55d68ed2a608931a31705041bf418d5cb78343884ae61c7e9",
+    "timeoutMs": 300000,
+    "preset": "max",
+    "controls": "defaults",
+    "loaderLayers": 3,
+    "verification": "Full public pipeline; Luau compiles outer output without executing customer code",
+    "runs": [
+      {
+        "seed": "73",
+        "totalMs": 131509.83299999998,
+        "stageMs": {
+          "macros": 1098.5569,
+          "core": 108649.31289999999,
+          "antitamper": 21761.963200000002
+        },
+        "outputBytes": 9093366,
+        "outputSha256": "b3d57364914d2273fa647be76727b5fdf934eec018f644fcb6b30f6631901902",
+        "usedFallback": false,
+        "matchesBaseline": null,
+        "steps": [
+          "OmitRegions",
+          "PeepholeOptimize",
+          "SplitStrings",
+          "MethodProxy",
+          "GlobalProxy",
+          "SharedStringPool",
+          "ControlFlowFlatten",
+          "MixedBooleanArithmetic",
+          "NumbersToExpressions",
+          "NumbersToExpressions",
+          "ConstantArray",
+          "Vmify",
+          "WrapInFunction",
+          "AddVararg",
+          "AntiTamper",
+          "AntiExecutor",
+          "ProxifyLocals",
+          "PeepholeOptimize"
+        ],
+        "luauCompiled": true
+      }
+    ]
+  },
+  "failedIntermediateRuns": {
+    "runs": [
+      {
+        "candidate": 1,
+        "exitCode": 4294967295,
+        "completed": false,
+        "sampledPeakPrivateBytes": 17438834688,
+        "sampledPeakWorkingSetBytes": 11955589120,
+        "samplingIntervalSeconds": 2
+      },
+      {
+        "candidate": 2,
+        "exitCode": 4294967295,
+        "completed": false,
+        "sampledPeakPrivateBytes": 18079817728,
+        "sampledPeakWorkingSetBytes": 14253568000,
+        "samplingIntervalSeconds": 2
+      },
+      {
+        "candidate": 3,
+        "exitCode": 4294967295,
+        "completed": false,
+        "sampledPeakPrivateBytes": 17083723776,
+        "sampledPeakWorkingSetBytes": 12863414272,
+        "samplingIntervalSeconds": 2
+      }
+    ],
+    "terminationCause": "Large compiler allocation spikes observed; process termination cause not independently established"
+  },
+  "smallFixtureParity": {
+    "identicalOutputReported": true,
+    "outputBytes": 998400,
+    "outputSha256": "1580c65bb621467e4952c3d7fa5e9f1eee25b9c580a1f66abe46a1bb60317f89",
+    "fixture": "scripts/fixtures/onyx-path-fidelity.luau"
+  },
+  "selectedRegressionEvidence": [
+    {
+      "passedInSelectedInvocation": 13,
+      "names": [
+        "tests::common_parser_nodes_keep_rare_syntax_out_of_their_inline_budget",
+        "provenance::tests::ciphertext_provenance_is_exact_and_scoped_to_the_build",
+        "source_map::tests::external_line_maps_remain_build_scoped_and_strip_cleanly",
+        "provenance::tests::capabilities_do_not_escape_a_build_or_a_thread",
+        "source_map::tests::locations_survive_reparse_and_do_not_trust_customer_markers",
+        "tests::empty_pass_list_is_lossless",
+        "source_map::tests::interpolation_and_nested_scopes_preserve_input",
+        "provenance::tests::source_cannot_forge_kernel_provenance_and_nested_scopes_restore",
+        "tests::identity_is_lossless",
+        "extended_syntax::tests::contextual_goto_is_lossless_without_stealing_identifier_uses",
+        "provenance::tests::stripping_preserves_all_other_tokens_and_trivia",
+        "tests::typed_and_loop_nodes_preserve_lossless_owning_visits",
+        "extended_syntax::tests::extended_operators_preserve_luau_identifiers_comments_and_strings"
+      ]
+    },
+    {
+      "passedInSelectedInvocation": 1,
+      "names": [
+        "bytecode_vm::tests::original_error_locations_survive_maximum_pipeline"
+      ]
+    },
+    {
+      "passedInSelectedInvocation": 6,
+      "names": [
+        "bytecode_vm::shared_vm::factory_graft_tests::factory_graft_preserves_source_order_nested_tables_and_nil_holes",
+        "bytecode_vm::tests::runtime_graft_matches_concatenation_with_eof_and_origin_metadata",
+        "mixed_vm::tests::routing_refreshes_grafted_offsets_without_losing_original_lines",
+        "rename::tests::grafted_helpers_match_unique_position_scope_analysis",
+        "proxify_locals::tests::grafted_marker_offsets_cannot_hide_an_unmarked_proxy_candidate",
+        "proxify_locals::tests::grafted_expression_closures_match_canonical_scope_resolution"
+      ]
+    },
+    {
+      "passedInSelectedInvocation": 1,
+      "names": [
+        "bytecode_vm::tests::automatic_mixed_vm_executes_customer_families_with_shared_templates"
+      ]
+    },
+    {
+      "passedInSelectedInvocation": 1,
+      "names": [
+        "bytecode_vm::tests::shared_prototypes_initialize_once_with_isolated_reentrant_frames"
+      ]
+    },
+    {
+      "passedInSelectedInvocation": 2,
+      "names": [
+        "native_source_errors::tests::cursor_insertion_keeps_owned_statements_captures_and_semicolons",
+        "native_source_errors::tests::tight_conditions_remain_valid_after_instrumentation_and_minification"
+      ]
+    },
+    {
+      "passedInSelectedInvocation": 4,
+      "names": [
+        "util::tests::empty_prefix_preserves_the_complete_block",
+        "util::tests::expression_replacements_preserve_lexical_boundary_trivia",
+        "util::tests::invalid_preludes_still_fail_closed - should panic",
+        "util::tests::prelude_splicing_preserves_nested_bodies_last_statements_and_trivia"
+      ]
+    }
+  ],
+  "comparisonLimits": [
+    "The failed large baseline produced no protected output; no exact speedup, large-output equality, or statistically stable runtime gain is claimed.",
+    "Windows native compilation still sampled up to 11691417600 private committed bytes; this does not establish production Linux peak memory or a memory-leak fix.",
+    "Native process wall times in the handoff are rounded; use stored native stage times or public-pipeline totalMs for exact report timings.",
+    "Public Maximum validation used one seed (73), default controls, three loader layers and the unchanged 300-second engine timeout. Other native fixtures used seed 334462.",
+    "Luau checks compile the outer protected script and do not execute Infinite Yield, Roblox APIs, or gameplay.",
+    "Linux resource validation, production publication, complete release gates and additional VM implementations are handled separately by root."
+  ],
+  "publicPipelineReady": true,
+  "consolidationChecks": {
+    "publicFixtureHashMatchesReport": true,
+    "binaryHashMatchesPublicReport": true,
+    "nativeSummaryOutputByteAndHashMatch": true,
+    "memorySampleMaximaRecomputed": true,
+    "selectedTestLogsHavePositivePassCountsAndNoFailureSummary": true,
+    "newHeavyProcessesStarted": false
+  },
+  "platform": "win32/x64",
+  "publicSource": {
+    "repository": "https://github.com/EdgeIY/infiniteyield",
+    "gitBlob": "2749c82de1818ed2b6c4e014d09720f2eec9f88d",
+    "normalization": "Remove only the final LF from the 487819-byte upstream file.",
+    "originalCustomerSourceAvailable": false
+  },
+  "privateConsolidationSha256": "7511c95c9a90326e0ab9d85f0328898605687e5f7dd4aa3dc02b05b028179a35"
+}

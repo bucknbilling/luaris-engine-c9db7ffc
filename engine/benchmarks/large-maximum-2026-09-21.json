@@ -1,0 +1,221 @@
+{
+  "schema": 1,
+  "date": "2026-09-21",
+  "scope": "Infinite Yield public Maximum defaults; compiler-only copy removal",
+  "fixture": {
+    "url": "https://raw.githubusercontent.com/EdgeIY/infiniteyield/master/source",
+    "upstreamSha256": "0d42bd5607b88b513be7d2c247eef9208a3fa06ca271f141028b2bc51fd082b2",
+    "sourceSha256": "5200cf4b963879832bf5f2007e5ee708a445dfd6e913ae6f1093c8aedfc545c0",
+    "normalization": "Remove the upstream final newline to match the reported 487782 bytes and 13395 lines",
+    "bytes": 487782,
+    "lines": 13395,
+    "optionsHash": "687b3e6e634548e4"
+  },
+  "binaries": {
+    "beforeSha256": "cb0593a823e5912a371d4b687e28019e95daedcfb8821815d60e0a902f9d1adc",
+    "afterSha256": "61e95a882bc0e2837663e68073d3021c175f0bd6bfbad8b1c983e0fa625e619d",
+    "afterSourceFingerprint": "02efd0aff036163bb68509fac31c98c1cf6c9db1b811a971ae875fe2b3b81949",
+    "beforeCommit": "7984e99496681257c267b1fdc1d392b8d8c3eb99"
+  },
+  "method": {
+    "seed": "334462",
+    "profile": "optimized locked release, LUARIS_PROFILE=1",
+    "productionTimeoutMs": 300000,
+    "baselineDiagnosticTimeoutMs": 900000,
+    "candidateDiagnosticTimeoutMs": 300000,
+    "concurrency": "serial, no concurrent test/build workload",
+    "guards": "Full Maximum defaults; checksum, runtime guards, bloat, decoy facade and all three loader layers enabled",
+    "verification": "Byte-for-byte complete protected output equality; no Roblox gameplay claim"
+  },
+  "before": {
+    "exitCode": 0,
+    "seconds": 309.2059264999989,
+    "ok": true,
+    "metrics": {
+      "appliedCompatFlags": [],
+      "bloatBytes": 42921,
+      "coreBytes": 33548772,
+      "decoyFacadeBytes": 25105,
+      "hardcodedGlobalCount": 0,
+      "inputBytes": 487782,
+      "loaderCodec": "lz",
+      "loaderCompressedBytes": 19446526,
+      "loaderEncodedBytes": 23769069,
+      "loaderLayers": 3,
+      "loaderNumberPacked": true,
+      "loaderPacked": true,
+      "loaderRawBytes": 32346260,
+      "loaderTokenized": false,
+      "outputBytes": 23798608,
+      "payloadPackCount": 0,
+      "preBytes": 493318,
+      "stageMs": {
+        "core": 257274.0861,
+        "post": 49823.4529,
+        "pre": 1716.7865
+      }
+    },
+    "error": null
+  },
+  "after": {
+    "exitCode": 0,
+    "seconds": 190.59509160000016,
+    "ok": true,
+    "metrics": {
+      "appliedCompatFlags": [],
+      "bloatBytes": 42921,
+      "coreBytes": 33548772,
+      "decoyFacadeBytes": 25105,
+      "hardcodedGlobalCount": 0,
+      "inputBytes": 487782,
+      "loaderCodec": "lz",
+      "loaderCompressedBytes": 19446526,
+      "loaderEncodedBytes": 23769069,
+      "loaderLayers": 3,
+      "loaderNumberPacked": true,
+      "loaderPacked": true,
+      "loaderRawBytes": 32346260,
+      "loaderTokenized": false,
+      "outputBytes": 23798608,
+      "payloadPackCount": 0,
+      "preBytes": 493318,
+      "stageMs": {
+        "core": 138784.7471,
+        "post": 49848.520000000004,
+        "pre": 1597.179
+      }
+    },
+    "error": null,
+    "identicalOutput": true,
+    "outputSha256": "5f7131534f8e9a0d371f3895a52bc1b451f2c2d37b2a27908c4d7f9617fc09a9"
+  },
+  "profileStageMs": {
+    "before": {
+      "omit_regions": 128.6,
+      "peephole_optimize": 0.2,
+      "rename": 82.0,
+      "split_strings": 315.9,
+      "method_proxy": 433.9,
+      "global_proxy": 1260.5,
+      "string_encrypt": 1294.3,
+      "control_flow_flatten": 931.5,
+      "mba": 8511.0,
+      "numbers_to_expressions": 5311.3,
+      "constant_array": 11301.0,
+      "bytecode_vm": 40139.5,
+      "addvararg": 50217.3,
+      "wrap_in_function": 4522.8,
+      "anti_tamper": 37042.8,
+      "anti_executor": 12673.2,
+      "proxify_locals": 1029.5,
+      "minify": 2130.0,
+      "restore_omit_regions": 0.0,
+      "print": 69441.3
+    },
+    "after": {
+      "omit_regions": 104.1,
+      "peephole_optimize": 0.0,
+      "rename": 77.1,
+      "split_strings": 310.9,
+      "method_proxy": 425.6,
+      "global_proxy": 1094.5,
+      "string_encrypt": 1290.0,
+      "control_flow_flatten": 860.5,
+      "mba": 8860.4,
+      "numbers_to_expressions": 5295.9,
+      "constant_array": 3659.3,
+      "bytecode_vm": 41236.5,
+      "addvararg": 7325.7,
+      "wrap_in_function": 4844.6,
+      "anti_tamper": 2796.8,
+      "anti_executor": 2819.8,
+      "proxify_locals": 1179.8,
+      "minify": 2220.5,
+      "restore_omit_regions": 0.0,
+      "print": 43916.7
+    }
+  },
+  "publicPipeline": {
+    "schema": 1,
+    "sourceSha256": "5200cf4b963879832bf5f2007e5ee708a445dfd6e913ae6f1093c8aedfc545c0",
+    "inputBytes": 487782,
+    "inputLines": 13395,
+    "optionsHash": "687b3e6e634548e4",
+    "binarySha256": "61e95a882bc0e2837663e68073d3021c175f0bd6bfbad8b1c983e0fa625e619d",
+    "timeoutMs": 300000,
+    "preset": "max",
+    "controls": "defaults",
+    "loaderLayers": 3,
+    "verification": "Full public pipeline; Luau compiles outer output without executing customer code",
+    "runs": [
+      {
+        "seed": "334462",
+        "totalMs": 212337.375,
+        "stageMs": {
+          "macros": 1725.6199,
+          "core": 155469.00170000002,
+          "antitamper": 55142.753399999994
+        },
+        "outputBytes": 23798608,
+        "outputSha256": "5f7131534f8e9a0d371f3895a52bc1b451f2c2d37b2a27908c4d7f9617fc09a9",
+        "usedFallback": false,
+        "matchesBaseline": true,
+        "luauCompiled": true,
+        "warnings": [
+          "Large script detected; Luaris kept all requested protection layers enabled and raised the size budget for this build.",
+          "Removed 26 comments before obfuscation.",
+          "Normalized line endings, trailing whitespace, and excessive blank lines.",
+          "Applied WYNF_JIT_MAX to 18 loop-heavy local functions."
+        ]
+      },
+      {
+        "seed": "1",
+        "totalMs": 194357.55049999998,
+        "stageMs": {
+          "macros": 1691.2946,
+          "core": 142282.0623,
+          "antitamper": 50384.193600000006
+        },
+        "outputBytes": 23515753,
+        "outputSha256": "ad659543b4ed2c3266869e3b3b1f9944c22809de0a5109a1dd166aaf7c9f6e09",
+        "usedFallback": false,
+        "matchesBaseline": null,
+        "luauCompiled": true,
+        "warnings": [
+          "Large script detected; Luaris kept all requested protection layers enabled and raised the size budget for this build.",
+          "Removed 26 comments before obfuscation.",
+          "Normalized line endings, trailing whitespace, and excessive blank lines.",
+          "Applied WYNF_JIT_MAX to 18 loop-heavy local functions."
+        ]
+      },
+      {
+        "seed": "73",
+        "totalMs": 189018.2711,
+        "stageMs": {
+          "macros": 1677.5595999999998,
+          "core": 133006.7143,
+          "antitamper": 54333.9972
+        },
+        "outputBytes": 22633935,
+        "outputSha256": "e128b0870a99ecf34d0ab43d2381ffef7f3cb5a7859f3ad129871df53b24ece2",
+        "usedFallback": false,
+        "matchesBaseline": null,
+        "luauCompiled": true,
+        "warnings": [
+          "Large script detected; Luaris kept all requested protection layers enabled and raised the size budget for this build.",
+          "Removed 26 comments before obfuscation.",
+          "Normalized line endings, trailing whitespace, and excessive blank lines.",
+          "Applied WYNF_JIT_MAX to 18 loop-heavy local functions."
+        ]
+      }
+    ]
+  },
+  "regressions": {
+    "rust": {
+      "passed": 468,
+      "failed": 0,
+      "ignored": 1,
+      "ignoredReason": "Existing dispatch performance benchmark, unrelated to this compiler-only change"
+    }
+  }
+}
